@@ -1,7 +1,5 @@
 **[Join Echo's Falcon Works Discord](https://discord.com/invite/Rv9mefpuxU)**
 
-# Line Jet - Grey Scorpion Helmets and NVG Rail for PoBIT
-
 Grey Scorpion HMD and NVG helmets for the PoBIT F-16V instead of black carbon, plus a new helmet with the bare NVG mounting rail.
 
 ![Scorpion HMD](https://github.com/user-attachments/assets/0920c8e5-5600-4ef6-ac98-8aae6470d6a1)
