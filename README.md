@@ -26,10 +26,6 @@ Grey Scorpion HMD and NVG helmets for the PoBIT F-16V instead of black carbon, p
 | ![Scorpion NVG Rail](https://github.com/user-attachments/assets/92e66662-845b-4e71-81e0-79f2f6414fe3) | ![Scorpion NVG Rail](https://github.com/user-attachments/assets/9c6789a7-b366-4eba-853f-9f1633d1ee49) |
 | ![Scorpion HMD](https://github.com/user-attachments/assets/0920c8e5-5600-4ef6-ac98-8aae6470d6a1) | ![Scorpion HMD](https://github.com/user-attachments/assets/4872b277-9b15-4092-a9ae-812f72203b2d) |
 
-## Download
-
-**[Download from DCS User Files](https://files.digitalcombatsimulator.com/en/files/3352860/)**
-
 ## Requirements
 
 - PoBIT F-16V with both Scorpion helmets (HMD and NVG) installed
